@@ -393,6 +393,7 @@ def validate_voucher_for_checkout(
         lines,
         checkout_info.channel,
         checkout_info.checkout.currency,
+        include_voucher=False,
     )
 
     customer_email = cast(str, get_customer_email_for_voucher_usage(checkout_info))
